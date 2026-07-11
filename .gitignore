@@ -1,0 +1,16 @@
+.env
+.env.local
+.env.*.local
+__pycache__/
+.pytest_cache/
+.venv/
+node_modules/
+dist/
+dist-server/
+coverage/
+training_logs/
+*.log
+*.sqlite
+*.sqlite3
+frontend/.vite/
+.codex_tmp/
